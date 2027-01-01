@@ -2,7 +2,17 @@ fileFormatVersion: 2
 guid: 5dfc6e731cfc402e6a1988dc73b27aaf
 ScriptedImporter:
   internalIDToNameTable: []
-  externalObjects: {}
+  externalObjects:
+  - first:
+      type: UnityEngine:AnimationClip
+      assembly: UnityEngine.AnimationModule
+      name: idle
+    second: {fileID: 7400000, guid: 267986d331f019eb1a3a9feb2fdb3818, type: 2}
+  - first:
+      type: UnityEngine:AnimationClip
+      assembly: UnityEngine.AnimationModule
+      name: run
+    second: {fileID: 7400000, guid: 75e1647a4501861299e8b5be26711046, type: 2}
   serializedVersion: 2
   userData: 
   assetBundleName: 
@@ -102,7 +112,7 @@ ScriptedImporter:
     generateIndividualEvents: 1
     generateSpriteAtlas: 1
   importFileNodeState: 1
-  platformSettingsDirtyTick: 639343906678684640
+  platformSettingsDirtyTick: 639343937831270320
   textureAssetName: 
   singleSpriteImportData:
   - name: 

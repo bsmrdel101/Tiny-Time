@@ -41,6 +41,7 @@ public class PlayerAttackController : MonoBehaviour
 
     GameObject slashObj = Instantiate(_slashPrefab, transform.position + offset, transform.rotation);
     slashObj.transform.SetParent(transform);
+    slashObj.GetComponentInChildren<SpriteRenderer>().flipX = _spriteRenderer.flipX;
 
     SlashEffect slashEffect = slashObj.GetComponent<SlashEffect>();
     slashEffect.OnHit += HandleSlashHit;
